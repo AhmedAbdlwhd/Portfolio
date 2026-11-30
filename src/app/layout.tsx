@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   // Pages set a short title ("Projects"); the template adds the name.
   title: { default: `${site.name} — ${site.role}`, template: `%s — ${site.name}` },
-  description: `${site.tagline} NLP, machine-learning and data-analysis projects by ${site.name}.`,
+  description: `${site.tagline} Machine-learning, NLP and AI-powered app projects by ${site.name}.`,
   applicationName: site.name,
   authors: [{ name: site.name, url: site.links.linkedin }],
   keywords: ["AI engineer", "machine learning engineer", "NLP", "data analysis", "Python", "scikit-learn", "portfolio", site.name],
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Footer />
           <CommandMenu projects={getProjects().map(({ slug, title, tags }) => ({ slug, title, tags }))} hasCv={hasCv()} />
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
