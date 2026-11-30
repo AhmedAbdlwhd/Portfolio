@@ -1,0 +1,127 @@
+<!doctype html>
+<!--
+  Source for the CV. Edit this file, then run `npm run cv` to rebuild
+  cv/Ahmed-Abdelwahed-CV.pdf and public/cv.pdf (the site's Download CV button).
+
+  ATS rules kept here on purpose:
+  - one column, read top to bottom; no tables, text boxes, icons or images
+  - standard section names (Summary, Experience, Projects, Education, Certifications, Skills)
+  - plain bullets, real text (not images), common font, dates as "Mon YYYY - Mon YYYY"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Ahmed Abdelwahed - CV</title>
+<style>
+  @page { size: A4; margin: 10mm 14mm; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #111; font-size: 9.3pt; line-height: 1.28; margin: 0; }
+  h1 { font-size: 19pt; margin: 0; }
+  .title { font-size: 11pt; font-weight: bold; margin: 2px 0 0; }
+  .contact { margin: 4px 0 0; font-size: 9pt; }
+  .contact a { color: #111; text-decoration: none; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.04em; margin: 9px 0 3px; padding-bottom: 2px; border-bottom: 1px solid #999; }
+  .item { margin: 0 0 4px; }
+  .head { display: flex; justify-content: space-between; gap: 12px; }
+  .head b { font-weight: bold; }
+  .sub { font-style: italic; }
+  ul { margin: 2px 0 0; padding-left: 16px; }
+  li { margin: 1px 0; }
+  p { margin: 2px 0 0; }
+</style>
+</head>
+<body>
+  <h1>Ahmed Abdelwahed</h1>
+  <p class="title">AI &amp; ML Engineer</p>
+  <p class="contact">
+    Kuala Lumpur, Malaysia | <a href="mailto:ahmed@ajxlabs.com">ahmed@ajxlabs.com</a> |
+    <a href="https://ahmed.ajxlabs.com">ahmed.ajxlabs.com</a> |
+    <a href="https://www.linkedin.com/in/ahmedabdlwhd/">linkedin.com/in/ahmedabdlwhd</a> |
+    <a href="https://github.com/AhmedAbdlwhd">github.com/AhmedAbdlwhd</a>
+  </p>
+
+  <h2>Summary</h2>
+  <p>AI and machine learning engineer and Computer Engineering (AI) student at UCSI University, with internship experience shipping 5 AI/ML projects at ArpuPlus and 1st place in a company-wide AI dubbing evaluation challenge. Builds end to end: data analysis, ML models (scikit-learn, PyTorch, XGBoost), NLP, and the web and mobile apps around them (React Native, Next.js, Supabase). Open to AI/ML engineering roles, remote or on-site, and willing to relocate.</p>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="head"><span><b>AI Engineer Intern</b>, ArpuPlus (ARPU Telecommunications Services), Cairo, Egypt</span><span>Feb 2026 - Apr 2026</span></div>
+    <ul>
+      <li>Built and shipped 5 AI/ML projects: data analysis, classification models (Iris, diabetes prediction), an NLP FAQ chatbot and a translation app, using EDA, supervised learning, agentic AI and NLP (NLTK).</li>
+      <li>Contributed to the AI Dubbing Portal for Shofha, an Arabic streaming platform: built the landing page, designed the transcript verifier UI, resolved audio clustering issues, evaluated model outputs and documented workflow improvements.</li>
+      <li>Won 1st place in the company-wide AI Dubbing System Evaluation Challenge (Jun 2026).</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Data Entry Clerk</b>, AMA Trading &amp; Import, Cairo, Egypt</span><span>2018 - 2020</span></div>
+    <ul>
+      <li>Entered and maintained customer, inventory and financial records and verified data accuracy.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="item">
+    <div class="head"><span><b>ILDQCS - AI Quality Inspection Station</b> (UCSI design project, team of 4)</span><span>2026 - Present</span></div>
+    <ul>
+      <li>Project manager and software and AI lead for a multi-sensor station that compares a scanned part to its CAD model and classifies it PASS, REWORK or SCRAP with an explainable AI model (Python, XGBoost, SHAP, ESP32).</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Sidequest</b> (co-founder, startup in development, team of 3)</span><span>2026 - Present</span></div>
+    <ul>
+      <li>iOS and Android app for saving places you discover online and going there with close friends. Full-stack: React Native, Expo, TypeScript, Supabase, PostgreSQL.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Coiffora</b> (co-founder, startup in development)</span><span>2026 - Present</span></div>
+    <ul>
+      <li>Salon booking startup. Working across business, product and engineering (React Native, Expo, Supabase).</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>University FAQ Chatbot</b> (Python, NLTK, scikit-learn, Streamlit)</span><span>Mar 2026</span></div>
+    <ul>
+      <li>TF-IDF retrieval chatbot with confidence scoring; answers "I don't know" below a 0.40 threshold and logs unanswered questions.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Language Translation Tool</b> (Python, PyQt6, REST APIs)</span><span>Mar 2026</span></div>
+    <ul>
+      <li>Desktop translator (English, Arabic, French) with automatic fallback between 2 translation providers and text-to-speech.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Iris Classification and Unemployment Analysis</b> (scikit-learn, pandas, Matplotlib)</span><span>Feb 2026</span></div>
+    <ul>
+      <li>Leak-free ML pipeline with 93.3% test accuracy; exploratory analysis of India's unemployment rising from about 10% to 24.9% during the COVID-19 lockdown.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="item">
+    <div class="head"><span><b>Bachelor of Computer Engineering (Artificial Intelligence) with Honours</b>, UCSI University</span><span>2024 - 2028 (expected)</span></div>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Foundation in Science</b>, UCSI University</span><span>2022 - 2023</span></div>
+  </div>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li>Intro to AI Engineering, Scrimba (Nov 2026)</li>
+    <li>Future AWS AI Programmer, Udacity (Sep 2026)</li>
+    <li>Foundations of Cybersecurity, Google (Aug 2026)</li>
+    <li>Google AI, Google (Jul 2026)</li>
+    <li>AWS AI Practitioner Challenge, Udacity (Jun 2026)</li>
+    <li>Machine Learning Specialization, DeepLearning.AI (Feb 2026)</li>
+    <li>SQL for Beginners, Packt (Apr 2026)</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <ul>
+    <li><b>AI and ML:</b> Machine Learning, Deep Learning, NLP, Computer Vision, Generative AI, Agentic AI, Prompt Engineering, Fine-tuning, Transformers, Explainable AI</li>
+    <li><b>Languages and libraries:</b> Python, SQL, TypeScript, JavaScript, PyTorch, scikit-learn, XGBoost, SHAP, NLTK, pandas, NumPy, Matplotlib, seaborn</li>
+    <li><b>Apps and cloud:</b> React, Next.js, React Native, Expo, Streamlit, PyQt6, Supabase, PostgreSQL, AWS, Vercel</li>
+    <li><b>Tools:</b> Git, GitHub, Jupyter, Claude, Claude Code, UI/UX Design, Project Management</li>
+    <li><b>Spoken languages:</b> Arabic (native), English</li>
+  </ul>
+</body>
+</html>
