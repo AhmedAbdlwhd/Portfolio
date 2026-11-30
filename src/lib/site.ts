@@ -1,7 +1,7 @@
 // One place for personal details. Pages and metadata read from here.
 export const site = {
   name: "Ahmed Abdelwahed",
-  role: "Aspiring AI & ML Engineer",
+  role: "AI & ML Engineer",
   tagline: "I build machine-learning tools people can actually use.",
   intro:
     "Computer Engineering (AI) student at UCSI University and former AI Engineer intern at ArpuPlus. I build NLP, classification and data-analysis projects end to end — from clean data to an interface someone can click.",
@@ -45,14 +45,14 @@ export const site = {
       name: "Sidequest",
       kind: "iOS & Android app",
       pitch: "Save places you discover online, then actually go there and share the moment with close friends.",
-      role: "Founder · Full-stack",
+      role: "Co-founder · Full-stack (team of 3)",
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "Mapbox"],
     },
     {
       name: "Coiffora",
       kind: "iOS & Android app",
       pitch: "Book a salon appointment in seconds: pick a service, see open times, book.",
-      role: "Co-founder · Mobile & backend",
+      role: "Co-founder · Business, product & engineering",
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
     },
     {
