@@ -16,7 +16,7 @@ export function Certifications({ certs }: { certs: Certification[] }) {
   return (
     <Section
       id="certifications"
-      eyebrow="03 / Credentials"
+      eyebrow="04 / Credentials"
       title="Certifications"
       action={
         <a href={site.links.credly} target="_blank" rel="noopener noreferrer" className="btn btn-glass glass">

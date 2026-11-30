@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
 
 const links = [
   { href: "/projects", label: "Work" },
+  { href: "/#building", label: "Building" },
   { href: "/#experience", label: "Experience" },
   { href: "/#certifications", label: "Certifications" },
   { href: "/#about", label: "About" },
@@ -73,7 +74,7 @@ export function Nav() {
                   <circle cx="11" cy="11" r="7" />
                   <path d="m20 20-3.5-3.5" />
                 </svg>
-                <kbd className="hidden font-mono text-xs md:inline">{mod === "⌘" ? "⌘K" : "Ctrl K"}</kbd>
+                <kbd className="hidden whitespace-nowrap font-mono text-xs md:inline">{mod === "⌘" ? "⌘K" : "Ctrl K"}</kbd>
               </button>
               <ThemeToggle />
               <button

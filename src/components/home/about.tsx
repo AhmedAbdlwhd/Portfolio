@@ -9,7 +9,7 @@ const label = "mb-4 font-mono text-xs uppercase tracking-widest text-muted";
 export function About() {
   const awards = getAwards();
   return (
-    <Section id="about" eyebrow="04 / About" title="About me">
+    <Section id="about" eyebrow="05 / About" title="About me">
       <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr]">
         <div className="space-y-10">
           <div className="space-y-5 text-lg text-muted">

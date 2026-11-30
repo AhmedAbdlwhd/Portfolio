@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 export function Experience() {
   const awards = getAwards();
   return (
-    <Section id="experience" eyebrow="02 / Experience" title="Experience">
+    <Section id="experience" eyebrow="03 / Experience" title="Experience">
       <div className="space-y-4">
         {site.experience.map((job) => (
           <article key={job.company + job.start} className="card p-6 sm:p-10">

@@ -57,6 +57,7 @@ export function CommandMenu({ projects, hasCv = false }: { projects: MenuProject
     return [
       { id: "home", group: "Pages", label: "Home", run: go("/") },
       { id: "projects", group: "Pages", label: "All projects", keywords: "work portfolio", run: go("/projects") },
+      { id: "building", group: "Pages", label: "Currently building", keywords: "sidequest coiffora baseirra ildqcs startup private in progress", run: go("/#building") },
       { id: "experience", group: "Pages", label: "Experience", keywords: "internship arpuplus work", run: go("/#experience") },
       { id: "certs", group: "Pages", label: "Certifications", keywords: "badges credly", run: go("/#certifications") },
       { id: "about", group: "Pages", label: "About", keywords: "timeline education skills", run: go("/#about") },

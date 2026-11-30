@@ -117,6 +117,11 @@
     animation: caret-blink 1.1s steps(1) infinite;
   }
 
+  /* Soft pulse on "In development" badges. */
+  .live-dot {
+    animation: live-pulse 2s ease-in-out infinite;
+  }
+
   /* Liquid glass: controls layer only (nav, buttons, ⌘K menu, terminal card).
      Frosted everywhere; Chromium adds SVG refraction (see .refraction below). */
   .glass {
@@ -279,6 +284,12 @@
   }
 }
 
+@keyframes live-pulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+
 @keyframes caret-blink {
   50% {
     opacity: 0;
@@ -289,7 +300,8 @@
   .card-hover:hover {
     transform: none;
   }
-  .caret {
+  .caret,
+  .live-dot {
     animation: none;
   }
   *,
