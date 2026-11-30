@@ -22,8 +22,8 @@ pipeline:
   - label: Respond
     detail: "answer, or fallback + log"
 metric:
-  value: "0.40"
-  label: confidence cutoff before it falls back
+  value: "15/15"
+  label: off-topic questions correctly refused in testing
 visual:
   type: chat
   question: How do I enroll?
@@ -53,15 +53,30 @@ Students ask the same questions over and over. Staff spend time repeating answer
 - In the demo, *"How do I apply for admission?"* matches at 100% confidence and *"What are the tuition fees?"* at 89.44%. An off-topic question (*"Who won the World Cup?"*) scores 0% and gets the fallback — and is logged.
 - The knowledge base is a CSV: editing `data/faqs.csv` changes the bot's answers with no code changes.
 
+## Evaluation
+
+The demo questions above share words with the FAQs, so I tested the bot properly: a separate set of **55 questions** that was never used for tuning. 40 are reworded versions of the 20 FAQs (two each), written with *different* vocabulary on purpose, and 15 are off-topic. Threshold left at 0.40.
+
+| Test | Result |
+|---|---|
+| Off-topic questions correctly refused | **15 / 15** (100%) |
+| Reworded questions answered correctly | **14 / 40** (35%) |
+| Reworded questions answered *wrongly* with confidence | 13 / 40 (33%) |
+| Reworded questions that fell back to "I don't know" | 13 / 40 (33%) |
+
+**What the failures show.** TF-IDF only matches words the question and the FAQ share. *"Can I live on campus?"* never reaches the housing FAQ, and *"How expensive is it to study here?"* never reaches the fees FAQ: no shared keywords, so the score is 0. Worse, when one shared word like *campus* appears, the bot can be confidently wrong (*"Where is the campus?"* matched the library FAQ at 0.66).
+
+The threshold does its main job, since nothing off-topic got through, but it can't catch a confident wrong match. The full test set and every result are in [this CSV](/projects/faq-chatbot/evaluation.csv).
+
 ## What I learned
 
-- Classic NLP still goes a long way — TF-IDF + cosine similarity handles paraphrases well.
+- Classic NLP goes a long way on questions that share keywords with the FAQ, but measuring it on reworded questions showed exactly where it breaks: it matches words, not meaning.
 - Preprocessing matters as much as the model.
-- A confidence threshold makes a bot trustworthy: saying "I don't know" and logging the gap beats a confident wrong answer.
+- A confidence threshold makes a bot safer: it refused every off-topic question. It can't stop a confident wrong match, though; that needs better retrieval, not a different cutoff.
 - Splitting preprocessing, vectorization, similarity and UI into modules let me add the CLI without touching the engine.
 
 ## Next steps
 
-- Swap TF-IDF for sentence embeddings to catch synonyms automatically.
+- Swap TF-IDF for sentence embeddings, then rerun the same 55-question test set and compare (target: well above 14 / 40 on reworded questions, still 15 / 15 refused).
 - Admin page to add FAQs from logged unknown questions.
 - Unit tests for the preprocessing pipeline.

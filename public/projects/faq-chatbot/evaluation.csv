@@ -1,0 +1,56 @@
+test_question,expected_faq,answered_with_faq,similarity,outcome
+Which degrees can I study here?,What programs does the university offer?,,0.0,"fell back to ""I don't know"""
+What majors are available at the university?,What programs does the university offer?,Are scholarships available?,0.5111,wrong answer
+How do I submit an application?,How can I apply for admission?,,0.0,"fell back to ""I don't know"""
+What is the process to get admitted?,How can I apply for admission?,,0.0,"fell back to ""I don't know"""
+What do I need to get accepted?,What are the admission requirements?,Do international students need a visa?,0.5382,wrong answer
+Which documents are required for admission?,What are the admission requirements?,How can I apply for admission?,0.6755,wrong answer
+When can I start applying?,When does the admission period open?,When do classes start?,0.7835,wrong answer
+When do applications open?,When does the admission period open?,When does the admission period open?,0.629,correct answer
+How expensive is it to study here?,How much are the tuition fees?,,0.0,"fell back to ""I don't know"""
+What does a semester cost?,How much are the tuition fees?,,0.0,"fell back to ""I don't know"""
+Can I get financial aid?,Are scholarships available?,,0.0,"fell back to ""I don't know"""
+Do you give out scholarships?,Are scholarships available?,Are scholarships available?,0.7424,correct answer
+Where do I submit my scholarship application?,How can I apply for a scholarship?,Are scholarships available?,0.7424,wrong answer
+What is the process to apply for financial support?,How can I apply for a scholarship?,How can I apply for admission?,0.4582,wrong answer
+Is there accommodation for students?,Does the university offer student housing?,Does the university offer student housing?,0.7365,correct answer
+Can I live on campus?,Does the university offer student housing?,Is there a campus library?,0.6602,wrong answer
+How do I get a room in the dorms?,How do I apply for student accommodation?,,0.0,"fell back to ""I don't know"""
+How can I request housing?,How do I apply for student accommodation?,Does the university offer student housing?,0.6113,wrong answer
+Can I study online?,Does the university provide online courses?,Does the university provide online courses?,0.5569,correct answer
+Are there any distance learning options?,Does the university provide online courses?,,0.0,"fell back to ""I don't know"""
+What can I use on campus?,What facilities are available on campus?,Is there a campus library?,0.6602,wrong answer
+Does the campus have a gym or labs?,What facilities are available on campus?,Is there a campus library?,0.6602,wrong answer
+Where is the campus?,Where is the university located?,Is there a campus library?,0.6602,wrong answer
+How do I get to the university?,Where is the university located?,Where is the university located?,0.5579,correct answer
+Is there any mental health support for students?,What student support services are available?,What student support services are available?,0.6865,correct answer
+Can I get help with my studies?,What student support services are available?,,0.0,"fell back to ""I don't know"""
+How do I reach admissions?,How can I contact the admissions office?,How can I apply for admission?,0.6755,wrong answer
+What is the admissions phone number or email?,How can I contact the admissions office?,How can I apply for admission?,0.6755,wrong answer
+How many years is a bachelor's degree?,What is the duration of undergraduate programs?,,0.0,"fell back to ""I don't know"""
+How long does an undergraduate degree take?,What is the duration of undergraduate programs?,What is the duration of undergraduate programs?,0.6167,correct answer
+Do foreign students need a visa?,Do international students need a visa?,Do international students need a visa?,0.8428,correct answer
+Do I need a student visa?,Do international students need a visa?,Do international students need a visa?,0.8428,correct answer
+Can I do an internship during my degree?,Does the university provide internship opportunities?,Does the university provide internship opportunities?,0.5569,correct answer
+Are there work placements with companies?,Does the university provide internship opportunities?,,0.0,"fell back to ""I don't know"""
+I forgot my portal password,How can I reset my student portal password?,How can I reset my student portal password?,0.7612,correct answer
+How do I change my login password?,How can I reset my student portal password?,How can I reset my student portal password?,0.5382,correct answer
+When does the semester begin?,When do classes start?,,0.0,"fell back to ""I don't know"""
+What is the start date for lectures?,When do classes start?,When do classes start?,0.7835,correct answer
+Does the university have a library?,Is there a campus library?,Is there a campus library?,0.6233,correct answer
+Where can I borrow books?,Is there a campus library?,,0.0,"fell back to ""I don't know"""
+Who won the World Cup?,(off-topic: should refuse),,0.0,refused (correct)
+What is the weather today?,(off-topic: should refuse),,0.0,refused (correct)
+Can you recommend a good restaurant nearby?,(off-topic: should refuse),,0.0,refused (correct)
+How do I cook pasta?,(off-topic: should refuse),,0.0,refused (correct)
+What is the capital of France?,(off-topic: should refuse),,0.0,refused (correct)
+Tell me a joke,(off-topic: should refuse),,0.0,refused (correct)
+What time is it?,(off-topic: should refuse),,0.0,refused (correct)
+How do I fix my car engine?,(off-topic: should refuse),,0.0,refused (correct)
+Who is the president of the United States?,(off-topic: should refuse),,0.0,refused (correct)
+What is the best programming language?,(off-topic: should refuse),,0.0,refused (correct)
+How tall is Mount Everest?,(off-topic: should refuse),,0.0,refused (correct)
+Can you book me a flight?,(off-topic: should refuse),,0.0,refused (correct)
+What's your favourite movie?,(off-topic: should refuse),,0.0,refused (correct)
+How do I lose weight?,(off-topic: should refuse),,0.0,refused (correct)
+Is it going to rain tomorrow?,(off-topic: should refuse),,0.0,refused (correct)
