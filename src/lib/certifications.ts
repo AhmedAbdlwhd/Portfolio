@@ -43,6 +43,17 @@ type CredlyBadge = {
   issuer?: { entities?: { entity?: { name?: string } }[] };
 };
 
+/** Introductory certificates left off the site to keep the list focused. They stay on Credly. */
+const HIDDEN = ["Git and GitHub Essentials", "Software Engineering Essentials", "Google Project Management Professional Certificate (v2)"];
+
+/** The organisation behind a badge, not the platform it was taken on: "Coursera, IBM" → "IBM". */
+function realIssuer(name: string, entities: string[]): string {
+  const org = entities.find((e) => e !== "Coursera");
+  if (org) return org;
+  if (/^google/i.test(name)) return "Google";
+  return entities[0] ?? "Credly";
+}
+
 const credlyBadgeUrl = (id: string) => `https://www.credly.com/badges/${id}`;
 const normalise = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
@@ -72,7 +83,10 @@ async function getCredly(): Promise<Certification[]> {
       .map((b) => ({
         id: b.id,
         name: b.badge_template.name,
-        issuer: b.issuer?.entities?.[0]?.entity?.name ?? "Credly",
+        issuer: realIssuer(
+          b.badge_template.name,
+          (b.issuer?.entities ?? []).map((e) => e.entity?.name).filter((n): n is string => !!n),
+        ),
         date: b.issued_at_date,
         url: credlyBadgeUrl(b.id),
         category: credlyCategory(b.id, b.badge_template.name),
@@ -85,7 +99,7 @@ async function getCredly(): Promise<Certification[]> {
     return (credlyFallback as FallbackBadge[]).map((b) => ({
       id: b.id,
       name: b.name,
-      issuer: b.issuer,
+      issuer: realIssuer(b.name, [b.issuer]),
       date: b.issuedAt,
       url: credlyBadgeUrl(b.id),
       category: b.category ?? credlyCategory(b.id, b.name),
@@ -110,7 +124,8 @@ export async function getCertifications(): Promise<Certification[]> {
       category: CATEGORIES.includes(m.category) ? m.category : "Other",
     }));
 
-  return [...credly, ...manual].sort((a, b) => b.date.localeCompare(a.date));
+  const hidden = new Set(HIDDEN.map(normalise));
+  return [...credly, ...manual].filter((c) => !hidden.has(normalise(c.name))).sort((a, b) => b.date.localeCompare(a.date));
 }
 
 /** Grouped by category (in CATEGORIES order), skipping empty groups. */

@@ -50,10 +50,16 @@ export function Certifications({ certs }: { certs: Certification[] }) {
                     href={c.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="card card-hover flex h-full items-center gap-4 !rounded-[24px] p-4"
+                    className="group card card-hover flex h-full items-center gap-4 !rounded-[24px] p-4"
                   >
                     {c.image ? (
-                      <Image src={c.image} alt="" width={48} height={48} className="size-12 shrink-0 object-contain" />
+                      <Image
+                        src={c.image}
+                        alt=""
+                        width={48}
+                        height={48}
+                        className="size-12 shrink-0 object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"
+                      />
                     ) : LOGOS[c.issuer.toLowerCase()] ? (
                       <span aria-hidden="true" className="grid size-12 shrink-0 place-items-center rounded-2xl border border-border bg-bg">
                         <span className={`logo-mask bg-text ${c.issuer === "IBM" ? "size-10" : "size-6"}`} style={{ "--logo": `url(${LOGOS[c.issuer.toLowerCase()]})` } as React.CSSProperties} />
