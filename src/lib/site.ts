@@ -19,7 +19,7 @@ export const site = {
   about: [
     "I'm a Computer Engineering student specialising in Artificial Intelligence at UCSI University. What drives me is AI/ML engineering as a whole: training models, building the systems around them, and using AI to automate work people shouldn't have to do by hand.",
     "I care about the part that usually gets skipped — making the result usable. My projects reflect that: a chatbot that knows when to say “I don't know”, a translator that survives an API outage, and analyses that check every claim with a number.",
-    "Right now I'm building four products that aren't public yet: two mobile apps, an AI learning workspace and an AI quality-inspection station. I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
+    "Right now I'm building four products that aren't public yet: a beauty and wellness marketplace, a mobile app, an AI learning workspace and an AI quality-inspection station. I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
   ],
 
   // Newest first.
@@ -50,8 +50,8 @@ export const site = {
     },
     {
       name: "Coiffora",
-      kind: "iOS & Android app",
-      pitch: "Book a salon appointment in seconds: pick a service, see open times, book.",
+      kind: "Startup · Beauty & wellness marketplace",
+      pitch: "A booking marketplace that connects customers with salons, spas, wellness centres and freelance beauty professionals, bringing them bookings and visibility. Like Grab, but for beauty and wellness.",
       role: "Co-founder · Business, product & engineering",
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
     },
