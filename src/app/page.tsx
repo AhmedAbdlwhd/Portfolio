@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { About } from "@/components/home/about";
+import { Building } from "@/components/home/building";
 import { Certifications } from "@/components/home/certifications";
 import { Contact } from "@/components/home/contact";
 import { Experience } from "@/components/home/experience";
@@ -23,7 +24,7 @@ const personJsonLd = {
   url: siteUrl,
   sameAs: [site.links.github, site.links.linkedin, site.links.credly],
   alumniOf: { "@type": "CollegeOrUniversity", name: "UCSI University" },
-  knowsAbout: site.skills.filter((s) => s.group !== "Languages").flatMap((s) => s.items),
+  knowsAbout: [...new Set(site.skills.filter((s) => s.group !== "Languages").flatMap((s) => s.items))],
 };
 
 export default async function Home() {
@@ -35,6 +36,7 @@ export default async function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <Hero projectCount={projects.length} certCount={certs.length} />
       <Featured projects={getFeaturedProjects()} />
+      <Building />
       <Experience />
       <Certifications certs={certs} />
       <About />

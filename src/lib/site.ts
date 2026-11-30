@@ -13,13 +13,13 @@ export const site = {
   },
   credlyUsername: "ahmedabdlwhd",
   // Shown in the hero terminal's profile.json.
-  focus: ["NLP", "machine learning", "data analysis"],
-  stack: ["Python", "scikit-learn", "NLTK", "SQL", "AWS"],
+  focus: ["machine learning", "NLP", "AI-powered apps"],
+  stack: ["Python", "PyTorch", "TypeScript", "React Native", "Supabase"],
 
   about: [
     "I'm a Computer Engineering student specialising in Artificial Intelligence at UCSI University. What drives me is AI/ML engineering as a whole: training models, building the systems around them, and using AI to automate work people shouldn't have to do by hand.",
     "I care about the part that usually gets skipped — making the result usable. My projects reflect that: a chatbot that knows when to say “I don't know”, a translator that survives an API outage, and analyses that check every claim with a number.",
-    "I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
+    "Right now I'm building four products that aren't public yet: two mobile apps, an AI learning workspace and an AI quality-inspection station. I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
   ],
 
   // Newest first.
@@ -39,6 +39,38 @@ export const site = {
       // Awards for this job come from content/awards.json (matched by company).
     },
   ],
+  // Private, unreleased work. Keep it to what's safe to share: no repo links, screenshots or internal details.
+  building: [
+    {
+      name: "Sidequest",
+      kind: "iOS & Android app",
+      pitch: "Save places you discover online, then actually go there and share the moment with close friends.",
+      role: "Founder · Full-stack",
+      stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "Mapbox"],
+    },
+    {
+      name: "Coiffora",
+      kind: "iOS & Android app",
+      pitch: "Book a salon appointment in seconds: pick a service, see open times, book.",
+      role: "Co-founder · Mobile & backend",
+      stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
+    },
+    {
+      name: "Baseirra",
+      kind: "Web app",
+      pitch: "An AI-powered workspace for learning.",
+      role: "Founder · Full-stack",
+      stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    },
+    {
+      name: "ILDQCS",
+      kind: "University design project · UCSI",
+      pitch: "A bench-scale inspection station that scans a part with several sensors, compares it to its CAD model and classifies it PASS, REWORK or SCRAP with an explainable AI model.",
+      role: "Project manager · Software & AI lead (team of 4)",
+      stack: ["Python", "XGBoost", "SHAP", "Computer Vision", "ESP32"],
+    },
+  ],
+
   // Shown as one small line under Experience.
   earlierExperience: [{ role: "Data Entry Clerk", company: "AMA Trading & Import", location: "Cairo, Egypt", dates: "2018 – 2020" }],
 
@@ -48,10 +80,13 @@ export const site = {
   ],
 
   skills: [
-    { group: "AI & ML", items: ["Machine Learning", "Deep Learning", "NLP", "NLTK", "scikit-learn", "Computer Vision", "Generative AI", "Prompt Engineering", "Agentic AI"] },
-    { group: "Data", items: ["Data Analysis", "EDA", "Data Visualization", "SQL", "PostgreSQL", "Jupyter"] },
-    { group: "Development", items: ["Python", "JavaScript", "HTML/CSS", "Git & GitHub", "AWS", "UI/UX Design"] },
-    { group: "Also", items: ["Cybersecurity fundamentals"] },
+    { group: "AI & ML", items: ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Generative AI", "Agentic AI", "Prompt Engineering", "Fine-tuning", "Transformer Models", "Explainable AI"] },
+    { group: "Python & ML", items: ["Python", "PyTorch", "scikit-learn", "XGBoost", "SHAP", "NLTK", "pandas", "NumPy"] },
+    { group: "AI tools", items: ["Claude", "Claude Code", "LLM APIs"] },
+    { group: "Data", items: ["SQL", "PostgreSQL", "EDA", "Data Visualization", "Matplotlib", "seaborn", "Jupyter"] },
+    { group: "Web & mobile", items: ["TypeScript", "JavaScript", "React", "Next.js", "React Native", "Expo", "Tailwind CSS", "HTML/CSS", "Streamlit", "PyQt6"] },
+    { group: "Backend & cloud", items: ["Supabase", "PostgreSQL", "AWS", "Vercel"] },
+    { group: "Tools & practice", items: ["Git", "GitHub", "UI/UX Design", "Project management", "ESP32", "Cybersecurity fundamentals"] },
     { group: "Languages", items: ["Arabic (native)", "English"] },
   ],
 
