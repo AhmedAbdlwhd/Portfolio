@@ -6,6 +6,17 @@ import { site } from "@/lib/site";
 const formatDate = (d: string) =>
   new Date(d + "T00:00:00").toLocaleString("en-US", { month: "short", year: "numeric" });
 
+/** Issuer logos in public/logos, drawn in the text colour so they suit both themes. */
+const LOGOS: Record<string, string> = {
+  google: "/logos/google.svg",
+  ibm: "/logos/ibm.svg",
+  udacity: "/logos/udacity.svg",
+  scrimba: "/logos/scrimba.svg",
+  packt: "/logos/packt.svg",
+  coursera: "/logos/coursera.svg",
+  "deeplearning.ai": "/logos/deeplearningai.png",
+};
+
 /** "IBM" stays "IBM"; "DeepLearning.AI" → "DL"; "Google" → "G". */
 const monogram = (issuer: string) =>
   issuer.length <= 4 && issuer === issuer.toUpperCase()
@@ -43,6 +54,10 @@ export function Certifications({ certs }: { certs: Certification[] }) {
                   >
                     {c.image ? (
                       <Image src={c.image} alt="" width={48} height={48} className="size-12 shrink-0 object-contain" />
+                    ) : LOGOS[c.issuer.toLowerCase()] ? (
+                      <span aria-hidden="true" className="grid size-12 shrink-0 place-items-center rounded-2xl border border-border bg-bg">
+                        <span className={`logo-mask bg-text ${c.issuer === "IBM" ? "size-10" : "size-6"}`} style={{ "--logo": `url(${LOGOS[c.issuer.toLowerCase()]})` } as React.CSSProperties} />
+                      </span>
                     ) : (
                       <span
                         aria-hidden="true"
