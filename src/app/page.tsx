@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { About } from "@/components/home/about";
-import { Building } from "@/components/home/building";
 import { Certifications } from "@/components/home/certifications";
 import { Contact } from "@/components/home/contact";
 import { Experience } from "@/components/home/experience";
@@ -37,7 +36,6 @@ export default async function Home() {
       <Hero projectCount={projects.length} certCount={certs.length} />
       <Featured projects={getFeaturedProjects()} />
       <Experience />
-      <Building />
       <About />
       <Certifications certs={certs} />
       <Contact />

@@ -45,7 +45,7 @@ type CredlyBadge = {
 };
 
 /** Introductory certificates, tucked behind "Show all" to keep the main list focused. */
-const BASIC = ["Git and GitHub Essentials", "Software Engineering Essentials", "Google Project Management Professional Certificate (v2)"];
+const BASIC = ["Git and GitHub Essentials", "Software Engineering Essentials"];
 
 /** The organisation behind a badge, not the platform it was taken on: "Coursera, IBM" → "IBM". */
 function realIssuer(name: string, entities: string[]): string {

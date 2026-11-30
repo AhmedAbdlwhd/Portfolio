@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { InProgress } from "@/components/home/building";
 import { Reveal } from "@/components/motion";
 import { ProjectCard } from "@/components/project-card";
 import { Section } from "@/components/section";
@@ -15,8 +16,8 @@ export function Featured({ projects }: { projects: Project[] }) {
   return (
     <Section
       id="work"
-      eyebrow="01 / Selected work"
-      title="Featured projects"
+      eyebrow="01 / Work"
+      title="Projects"
       action={
         <Link href="/projects" className="btn btn-glass glass">
           All projects <span aria-hidden="true">→</span>
@@ -32,6 +33,9 @@ export function Featured({ projects }: { projects: Project[] }) {
           </li>
         ))}
       </ul>
+      <div className="mt-16">
+        <InProgress />
+      </div>
     </Section>
   );
 }

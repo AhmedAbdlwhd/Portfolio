@@ -10,7 +10,6 @@ import { site } from "@/lib/site";
 const links = [
   { href: "/projects", label: "Work" },
   { href: "/#experience", label: "Experience" },
-  { href: "/#building", label: "Building" },
   { href: "/#about", label: "About" },
   { href: "/#certifications", label: "Certifications" },
   { href: "/#contact", label: "Contact" },
