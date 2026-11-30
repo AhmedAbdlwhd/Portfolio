@@ -2,9 +2,9 @@
 export const site = {
   name: "Ahmed Abdelwahed",
   role: "AI & ML Engineer",
-  tagline: "I build machine-learning tools people can actually use.",
+  tagline: "I build AI products, from the model to the app people use.",
   intro:
-    "Computer Engineering (AI) student at UCSI University and former AI Engineer intern at ArpuPlus. I build NLP, classification and data-analysis projects end to end — from clean data to an interface someone can click.",
+    "Computer Engineering (AI) student at UCSI University, former AI Engineer intern at ArpuPlus and co-founder of two startups in progress. I build end to end: the data, the ML model and the mobile or web app around it.",
   email: "ahmed@ajxlabs.com",
   links: {
     github: "https://github.com/AhmedAbdlwhd",
@@ -19,11 +19,37 @@ export const site = {
   about: [
     "I'm a Computer Engineering student specialising in Artificial Intelligence at UCSI University. What drives me is AI/ML engineering as a whole: training models, building the systems around them, and using AI to automate work people shouldn't have to do by hand.",
     "I care about the part that usually gets skipped — making the result usable. My projects reflect that: a chatbot that knows when to say “I don't know”, a translator that survives an API outage, and analyses that check every claim with a number.",
-    "Right now I'm building four products that aren't public yet: a beauty and wellness marketplace, a mobile app, an AI learning workspace and an AI quality-inspection station. I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
+    "Right now I'm building four products that aren't public yet: two mobile apps, an AI learning workspace and an AI quality-inspection station. I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
   ],
 
   // Newest first.
   experience: [
+    {
+      role: "Co-founder",
+      company: "Sidequest",
+      companyDetail: "Startup · iOS & Android app",
+      location: "Remote",
+      type: "Team of 3",
+      start: "2026",
+      end: "Present",
+      points: [
+        "Co-founding a mobile app for saving places you discover online and going there with close friends.",
+        "Building it full-stack with React Native, Expo, TypeScript and Supabase. In private development.",
+      ],
+    },
+    {
+      role: "Co-founder",
+      company: "Coiffora",
+      companyDetail: "Startup",
+      location: "Remote",
+      type: "Founding team",
+      start: "2026",
+      end: "Present",
+      points: [
+        "Co-founding the business and working across business, product and engineering.",
+        "Building the product with React Native, Expo and Supabase. In private development.",
+      ],
+    },
     {
       role: "AI Engineer (Internship)",
       company: "ArpuPlus",
@@ -50,8 +76,8 @@ export const site = {
     },
     {
       name: "Coiffora",
-      kind: "Startup · Beauty & wellness marketplace",
-      pitch: "A booking marketplace that connects customers with salons, spas, wellness centres and freelance beauty professionals, bringing them bookings and visibility. Like Grab, but for beauty and wellness.",
+      kind: "Startup",
+      pitch: "Book a salon appointment in seconds: pick a service, see open times, book.",
       role: "Co-founder · Business, product & engineering",
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
     },
@@ -92,6 +118,7 @@ export const site = {
 
   // Education, experience and project milestones only. Newest first.
   timeline: [
+    { date: "2026", title: "Co-founded Sidequest and Coiffora", detail: "Two startups in private development." },
     { date: "Jun 2026", title: "Won 1st place, AI Dubbing System Evaluation Challenge", detail: "ArpuPlus — company-wide challenge for the Shofha AI dubbing system." },
     { date: "Apr 2026", title: "Completed AI Engineer internship", detail: "ArpuPlus — shipped 5 AI/ML projects and contributed to the Shofha AI Dubbing Portal." },
     { date: "Mar 2026", title: "Built an NLP FAQ chatbot and a desktop translator", detail: "TF-IDF retrieval with confidence scoring; PyQt6 app with API fallback." },

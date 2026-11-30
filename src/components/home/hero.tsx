@@ -12,6 +12,7 @@ export function Hero({ projectCount, certCount }: { projectCount: number; certCo
     focus: site.focus,
     stack: site.stack,
     projects: projectCount,
+    building: site.building.length,
     certifications: certCount,
     email: site.email,
   });
