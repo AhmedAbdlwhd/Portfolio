@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-11-30T12:18:57.991Z",
+        "reason": "Claude decided: cv/cv.html is an ATS-targeted CV; a standard system font like Arial is chosen on purpose so ATS parsers read the PDF text reliably"
+      }
+    ]
+  }
+}
