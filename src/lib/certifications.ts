@@ -20,6 +20,7 @@ export type Certification = {
   url: string; // where the credential can be verified
   category: Category;
   image?: string; // Credly badge image
+  basic?: boolean; // introductory: shown only under "Show all"
 };
 
 type ManualEntry = {
@@ -43,14 +44,14 @@ type CredlyBadge = {
   issuer?: { entities?: { entity?: { name?: string } }[] };
 };
 
-/** Introductory certificates left off the site to keep the list focused. They stay on Credly. */
-const HIDDEN = ["Git and GitHub Essentials", "Software Engineering Essentials", "Google Project Management Professional Certificate (v2)"];
+/** Introductory certificates, tucked behind "Show all" to keep the main list focused. */
+const BASIC = ["Git and GitHub Essentials", "Software Engineering Essentials", "Google Project Management Professional Certificate (v2)"];
 
 /** The organisation behind a badge, not the platform it was taken on: "Coursera, IBM" → "IBM". */
 function realIssuer(name: string, entities: string[]): string {
   const org = entities.find((e) => e !== "Coursera");
   if (org) return org;
-  if (/^google/i.test(name)) return "Google";
+  if (/^google\b/i.test(name)) return "Google";
   return entities[0] ?? "Credly";
 }
 
@@ -124,8 +125,10 @@ export async function getCertifications(): Promise<Certification[]> {
       category: CATEGORIES.includes(m.category) ? m.category : "Other",
     }));
 
-  const hidden = new Set(HIDDEN.map(normalise));
-  return [...credly, ...manual].filter((c) => !hidden.has(normalise(c.name))).sort((a, b) => b.date.localeCompare(a.date));
+  const basic = new Set(BASIC.map(normalise));
+  return [...credly, ...manual]
+    .map((c) => (basic.has(normalise(c.name)) ? { ...c, basic: true } : c))
+    .sort((a, b) => b.date.localeCompare(a.date));
 }
 
 /** Grouped by category (in CATEGORIES order), skipping empty groups. */
