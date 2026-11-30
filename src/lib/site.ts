@@ -25,32 +25,6 @@ export const site = {
   // Newest first.
   experience: [
     {
-      role: "Co-founder",
-      company: "Sidequest",
-      companyDetail: "Startup · iOS & Android app",
-      location: "Remote",
-      type: "Team of 3",
-      start: "2026",
-      end: "Present",
-      points: [
-        "Co-founding a mobile app for saving places you discover online and going there with close friends.",
-        "Building it full-stack with React Native, Expo, TypeScript and Supabase. In private development.",
-      ],
-    },
-    {
-      role: "Co-founder",
-      company: "Coiffora",
-      companyDetail: "Startup",
-      location: "Remote",
-      type: "Founding team",
-      start: "2026",
-      end: "Present",
-      points: [
-        "Co-founding the business and working across business, product and engineering.",
-        "Building the product with React Native, Expo and Supabase. In private development.",
-      ],
-    },
-    {
       role: "AI Engineer (Internship)",
       company: "ArpuPlus",
       companyDetail: "ARPU Telecommunications Services",
@@ -118,7 +92,6 @@ export const site = {
 
   // Education, experience and project milestones only. Newest first.
   timeline: [
-    { date: "2026", title: "Co-founded Sidequest and Coiffora", detail: "Two startups in private development." },
     { date: "Jun 2026", title: "Won 1st place, AI Dubbing System Evaluation Challenge", detail: "ArpuPlus — company-wide challenge for the Shofha AI dubbing system." },
     { date: "Apr 2026", title: "Completed AI Engineer internship", detail: "ArpuPlus — shipped 5 AI/ML projects and contributed to the Shofha AI Dubbing Portal." },
     { date: "Mar 2026", title: "Built an NLP FAQ chatbot and a desktop translator", detail: "TF-IDF retrieval with confidence scoring; PyQt6 app with API fallback." },
