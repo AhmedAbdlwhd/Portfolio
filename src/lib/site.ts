@@ -4,7 +4,7 @@ export const site = {
   role: "AI & ML Engineer",
   tagline: "I build AI products, from the model to the app people use.",
   intro:
-    "Computer Engineering (AI) student at UCSI University, former AI Engineer intern at ArpuPlus and co-founder of two startups in progress. I build end to end: the data, the ML model and the mobile or web app around it.",
+    "Computer Engineering (AI) student at UCSI University, and former AI Engineer intern at ArpuPlus. I build end to end: the data, the ML model and the mobile or web app around it.",
   email: "ahmed@ajxlabs.com",
   links: {
     github: "https://github.com/AhmedAbdlwhd",
@@ -40,20 +40,6 @@ export const site = {
   ],
   // Private, unreleased work. Keep it to what's safe to share: no repo links, screenshots or internal details.
   building: [
-    {
-      name: "Sidequest",
-      kind: "iOS & Android app",
-      pitch: "Save places you discover online, then actually go there and share the moment with close friends.",
-      role: "Co-founder · Full-stack (team of 3)",
-      stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "Mapbox"],
-    },
-    {
-      name: "Coiffora",
-      kind: "Startup",
-      pitch: "Book a salon appointment in seconds: pick a service, see open times, book.",
-      role: "Co-founder · Business, product & engineering",
-      stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
-    },
     {
       name: "Baseirra",
       kind: "Web app",
