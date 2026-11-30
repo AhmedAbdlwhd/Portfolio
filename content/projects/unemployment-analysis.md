@@ -5,7 +5,7 @@ tags: [Data]
 stack: [Python, pandas, NumPy, Matplotlib, seaborn, Jupyter]
 date: 2026-02
 featured: true
-order: 4
+order: 3
 repo: https://github.com/AhmedAbdlwhd/unemployment-analysis
 metric:
   value: "24.9%"

@@ -22,18 +22,20 @@ type RevealProps = {
   className?: string;
 };
 
-/** Gentle fade + rise. With reduced motion on, Motion skips the movement. */
+/**
+ * The hero gets one gentle fade + rise on load; everything else is simply visible.
+ * Scroll-triggered fades left sections blank when jumped to from the nav, so they were removed.
+ * With reduced motion on, Motion skips the movement.
+ */
 export function Reveal({ children, delay = 0, onLoad = false, className }: RevealProps) {
-  // On load: start at 0.01 (not 0) so the hero stays eligible as the page's "largest paint" (page-speed score).
-  // On scroll: start at 0 so accessibility checkers treat not-yet-revealed content as hidden, not low-contrast.
-  const hidden = { opacity: onLoad ? 0.01 : 0, y: 20 };
-  const shown = { opacity: 1, y: 0 };
+  if (!onLoad) return <div className={className}>{children}</div>;
+  // Start at 0.01 (not 0) so the hero stays eligible as the page's "largest paint" (page-speed score).
   return (
     <m.div
       className={className}
-      initial={hidden}
-      {...(onLoad ? { animate: shown } : { whileInView: shown, viewport: { once: true, margin: "-60px" } })}
-      transition={{ duration: 0.7, ease, delay }}
+      initial={{ opacity: 0.01, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6, ease, delay }}
     >
       {children}
     </m.div>

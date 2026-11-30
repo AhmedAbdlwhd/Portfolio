@@ -80,24 +80,10 @@ export const site = {
   ],
 
   skills: [
-    { group: "AI & ML", items: ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Generative AI", "Agentic AI", "Prompt Engineering", "Fine-tuning", "Transformer Models", "Explainable AI"] },
-    { group: "Python & ML", items: ["Python", "PyTorch", "scikit-learn", "XGBoost", "SHAP", "NLTK", "pandas", "NumPy"] },
-    { group: "AI tools", items: ["Claude", "Claude Code", "LLM APIs"] },
-    { group: "Data", items: ["SQL", "PostgreSQL", "EDA", "Data Visualization", "Matplotlib", "seaborn", "Jupyter"] },
-    { group: "Web & mobile", items: ["TypeScript", "JavaScript", "React", "Next.js", "React Native", "Expo", "Tailwind CSS", "HTML/CSS", "Streamlit", "PyQt6"] },
-    { group: "Backend & cloud", items: ["Supabase", "PostgreSQL", "AWS", "Vercel"] },
-    { group: "Tools & practice", items: ["Git", "GitHub", "UI/UX Design", "Project management", "ESP32", "Cybersecurity fundamentals"] },
+    { group: "AI & ML", items: ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Generative & Agentic AI"] },
+    { group: "Python & data", items: ["Python", "PyTorch", "scikit-learn", "XGBoost", "pandas", "SQL"] },
+    { group: "Apps & backend", items: ["TypeScript", "React", "Next.js", "React Native", "Supabase", "PostgreSQL"] },
+    { group: "Cloud & tools", items: ["AWS", "Vercel", "Git & GitHub", "Claude Code"] },
     { group: "Languages", items: ["Arabic (native)", "English"] },
-  ],
-
-  // Education, experience and project milestones only. Newest first.
-  timeline: [
-    { date: "Jun 2026", title: "Won 1st place, AI Dubbing System Evaluation Challenge", detail: "ArpuPlus — company-wide challenge for the Shofha AI dubbing system." },
-    { date: "Apr 2026", title: "Completed AI Engineer internship", detail: "ArpuPlus — shipped 5 AI/ML projects and contributed to the Shofha AI Dubbing Portal." },
-    { date: "Mar 2026", title: "Built an NLP FAQ chatbot and a desktop translator", detail: "TF-IDF retrieval with confidence scoring; PyQt6 app with API fallback." },
-    { date: "Feb 2026", title: "First end-to-end ML and data projects", detail: "Iris classification (93.3% accuracy) and a COVID-19 unemployment analysis." },
-    { date: "Feb 2026", title: "Started AI Engineer internship", detail: "ArpuPlus, ARPU Telecommunications Services — Cairo, Egypt." },
-    { date: "2024", title: "Started BSc (Hons) Computer Engineering (AI)", detail: "UCSI University — expected 2028." },
-    { date: "2022 – 2023", title: "Foundation in Science", detail: "UCSI University" },
   ],
 } as const;

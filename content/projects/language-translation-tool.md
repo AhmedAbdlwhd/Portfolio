@@ -5,7 +5,7 @@ tags: [Apps]
 stack: [Python, PyQt6, requests, pyttsx3]
 date: 2026-03
 featured: true
-order: 3
+order: 2
 repo: https://github.com/AhmedAbdlwhd/language-translation-tool
 metric:
   value: "2"

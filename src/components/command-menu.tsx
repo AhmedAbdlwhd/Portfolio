@@ -60,7 +60,7 @@ export function CommandMenu({ projects, hasCv = false }: { projects: MenuProject
       { id: "building", group: "Pages", label: "Currently building", keywords: "sidequest coiffora baseirra ildqcs startup private in progress", run: go("/#building") },
       { id: "experience", group: "Pages", label: "Experience", keywords: "internship arpuplus work", run: go("/#experience") },
       { id: "certs", group: "Pages", label: "Certifications", keywords: "badges credly", run: go("/#certifications") },
-      { id: "about", group: "Pages", label: "About", keywords: "timeline education skills", run: go("/#about") },
+      { id: "about", group: "Pages", label: "About", keywords: "education awards skills", run: go("/#about") },
       { id: "contact", group: "Pages", label: "Contact", keywords: "hire email", run: go("/#contact") },
       ...projects.map(
         (p): Item => ({

@@ -5,7 +5,7 @@ tags: [ML]
 stack: [Python, scikit-learn, pandas, NumPy]
 date: 2026-02
 featured: true
-order: 2
+order: 4
 repo: https://github.com/AhmedAbdlwhd/iris-flower-classification
 metric:
   value: "93.3%"

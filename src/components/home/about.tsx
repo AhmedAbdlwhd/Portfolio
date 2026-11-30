@@ -11,15 +11,15 @@ export function About() {
   return (
     <Section id="about" eyebrow="05 / About" title="About me">
       <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr]">
-        <div className="space-y-10">
-          <div className="space-y-5 text-lg text-muted">
-            {site.about.map((p) => (
-              <p key={p} className="text-pretty">
-                {p}
-              </p>
-            ))}
-          </div>
+        <div className="space-y-5 text-lg text-muted">
+          {site.about.map((p) => (
+            <p key={p} className="text-pretty">
+              {p}
+            </p>
+          ))}
+        </div>
 
+        <div className="space-y-10">
           <div>
             <h3 className={label}>Education</h3>
             <ul className="space-y-3">
@@ -69,20 +69,6 @@ export function About() {
               </ul>
             </div>
           )}
-        </div>
-
-        <div>
-          <h3 className={label}>Timeline</h3>
-          <ol className="relative space-y-8 border-l border-border pl-8">
-            {site.timeline.map((item) => (
-              <li key={item.date + item.title} className="relative">
-                <span aria-hidden="true" className="absolute -left-[37px] top-1.5 size-2.5 rounded-full border-2 border-bg bg-accent ring-1 ring-border" />
-                <p className="font-mono text-xs text-muted">{item.date}</p>
-                <p className="mt-1 font-semibold">{item.title}</p>
-                <p className="mt-1 text-sm text-muted">{item.detail}</p>
-              </li>
-            ))}
-          </ol>
         </div>
       </div>
 
