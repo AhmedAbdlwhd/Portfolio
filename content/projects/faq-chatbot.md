@@ -7,6 +7,20 @@ date: 2026-03
 featured: true
 order: 1
 repo: https://github.com/AhmedAbdlwhd/faq-chatbot
+context: Built during my ArpuPlus AI Engineer internship
+pipeline:
+  - label: Question
+    detail: "typed by a student"
+  - label: Clean
+    detail: "NLTK + synonym map"
+  - label: Vectorise
+    detail: "TF-IDF"
+  - label: Match
+    detail: "cosine similarity"
+  - label: Check
+    detail: "score ≥ 0.40?"
+  - label: Respond
+    detail: "answer, or fallback + log"
 metric:
   value: "0.40"
   label: confidence cutoff before it falls back

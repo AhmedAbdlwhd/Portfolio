@@ -18,8 +18,7 @@ export const site = {
 
   about: [
     "I'm a Computer Engineering student specialising in Artificial Intelligence at UCSI University. What drives me is AI/ML engineering as a whole: training models, building the systems around them, and using AI to automate work people shouldn't have to do by hand.",
-    "I care about the part that usually gets skipped — making the result usable. My projects reflect that: a chatbot that knows when to say “I don't know”, a translator that survives an API outage, and analyses that check every claim with a number.",
-    "Right now I'm building four products that aren't public yet: two mobile apps, an AI learning workspace and an AI quality-inspection station. I'm working toward an AI/ML engineering role, learning by building one project at a time. I'm open to remote or on-site work, and happy to relocate.",
+    "I care about the part that usually gets skipped: making the result usable. A chatbot that knows when to say “I don't know”, a translator that survives an API outage, and analyses that back every claim with a number.",
   ],
 
   // Newest first.
@@ -64,7 +63,7 @@ export const site = {
     },
     {
       name: "ILDQCS",
-      kind: "University design project · UCSI",
+      kind: "AI quality-inspection station · UCSI design project",
       pitch: "A bench-scale inspection station that scans a part with several sensors, compares it to its CAD model and classifies it PASS, REWORK or SCRAP with an explainable AI model.",
       role: "Project manager · Software & AI lead (team of 4)",
       stack: ["Python", "XGBoost", "SHAP", "Computer Vision", "ESP32"],
@@ -80,10 +79,9 @@ export const site = {
   ],
 
   skills: [
-    { group: "AI & ML", items: ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Generative & Agentic AI"] },
-    { group: "Python & data", items: ["Python", "PyTorch", "scikit-learn", "XGBoost", "pandas", "SQL"] },
-    { group: "Apps & backend", items: ["TypeScript", "React", "Next.js", "React Native", "Supabase", "PostgreSQL"] },
-    { group: "Cloud & tools", items: ["AWS", "Vercel", "Git & GitHub", "Claude Code"] },
+    { group: "AI & ML", items: ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Generative & Agentic AI", "PyTorch", "scikit-learn", "XGBoost"] },
+    { group: "Data", items: ["Python", "pandas", "SQL", "PostgreSQL"] },
+    { group: "Apps & cloud", items: ["TypeScript", "React", "Next.js", "React Native", "Supabase", "AWS", "Vercel", "Git & GitHub", "Claude Code"] },
     { group: "Languages", items: ["Arabic (native)", "English"] },
   ],
 } as const;

@@ -4,9 +4,21 @@ summary: A complete, reproducible ML pipeline that predicts an iris species from
 tags: [ML]
 stack: [Python, scikit-learn, pandas, NumPy]
 date: 2026-02
-featured: true
+featured: false
 order: 4
 repo: https://github.com/AhmedAbdlwhd/iris-flower-classification
+context: Built during my ArpuPlus AI Engineer internship
+pipeline:
+  - label: Data
+    detail: "150 flowers, 4 features"
+  - label: Split
+    detail: "stratified 60/40"
+  - label: Scale
+    detail: "fit on train only"
+  - label: Train
+    detail: "logistic regression"
+  - label: Evaluate
+    detail: "accuracy, matrix, F1"
 metric:
   value: "93.3%"
   label: test accuracy

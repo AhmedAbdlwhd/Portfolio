@@ -32,6 +32,8 @@ export type Project = {
   demoUrl?: string; // "Try it live" button + embedded preview
   demoVideo?: string; // YouTube link or .mp4
   metric?: { value: string; label: string };
+  context?: string; // e.g. "Built during my ArpuPlus internship"
+  pipeline?: { label: string; detail?: string }[]; // steps drawn as a diagram on the case study
   visual?: Visual;
   images: ProjectImage[]; // first one is the cover
   body: string; // Markdown case study
@@ -77,6 +79,8 @@ function read(file: string): Project {
     demoUrl: data.demoUrl || undefined,
     demoVideo: data.demoVideo || undefined,
     metric: data.metric,
+    context: data.context || undefined,
+    pipeline: Array.isArray(data.pipeline) ? data.pipeline : undefined,
     visual: data.visual,
     images: readImages(file, data.images),
     body: content.trim(),

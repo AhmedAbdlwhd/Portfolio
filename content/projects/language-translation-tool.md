@@ -7,6 +7,18 @@ date: 2026-03
 featured: true
 order: 2
 repo: https://github.com/AhmedAbdlwhd/language-translation-tool
+context: Built during my ArpuPlus AI Engineer internship
+pipeline:
+  - label: Input
+    detail: "EN, AR or FR text"
+  - label: Validate
+    detail: "empty, 2,000-char limit"
+  - label: Translate
+    detail: "LibreTranslate"
+  - label: Fallback
+    detail: "MyMemory API if it fails"
+  - label: Speak
+    detail: "offline text-to-speech"
 metric:
   value: "2"
   label: translation providers with automatic fallback

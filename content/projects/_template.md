@@ -17,6 +17,11 @@ repo: https://github.com/AhmedAbdlwhd/my-new-project   # "Code" button
 # demoUrl: https://my-app.streamlit.app  # "Try it live" button (+ embedded preview) — hidden when empty
 # demoVideo: https://www.youtube.com/watch?v=XXXXXXXXXXX  # demo video (YouTube or a .mp4 link) — optional
 
+# context: Built during my ArpuPlus internship   # shown on the case study (optional, only if true)
+# pipeline:                              # steps drawn as a diagram on the case study (optional)
+#   - label: Data
+#     detail: "what happens here"
+
 # One big number for the card (optional)
 metric:
   value: "95%"

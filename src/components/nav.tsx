@@ -9,10 +9,10 @@ import { site } from "@/lib/site";
 
 const links = [
   { href: "/projects", label: "Work" },
-  { href: "/#building", label: "Building" },
   { href: "/#experience", label: "Experience" },
-  { href: "/#certifications", label: "Certifications" },
+  { href: "/#building", label: "Building" },
   { href: "/#about", label: "About" },
+  { href: "/#certifications", label: "Certifications" },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -66,7 +66,7 @@ export function Nav() {
               <button
                 type="button"
                 onClick={openCommandMenu}
-                aria-label={`Search and jump (${mod === "⌘" ? "Command" : "Control"} K)`}
+                aria-label={`Search and jump, ${mod === "⌘" ? "⌘K" : "Ctrl K"}`}
                 aria-keyshortcuts={mod === "⌘" ? "Meta+K" : "Control+K"}
                 className="flex h-9 items-center gap-2 rounded-full px-2.5 text-muted transition-colors hover:bg-text/5 hover:text-text"
               >

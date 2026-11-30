@@ -1,12 +1,12 @@
 import { Section } from "@/components/section";
-import { getAwards, medal } from "@/lib/awards";
+import { getAwards } from "@/lib/awards";
 import { formatMonth } from "@/lib/format";
 import { site } from "@/lib/site";
 
 export function Experience() {
   const awards = getAwards();
   return (
-    <Section id="experience" eyebrow="03 / Experience" title="Experience">
+    <Section id="experience" eyebrow="02 / Experience" title="Experience">
       <div className="space-y-4">
         {site.experience.map((job) => (
           <article key={job.company + job.start} className="card p-6 sm:p-10">
@@ -36,20 +36,11 @@ export function Experience() {
             {awards
               .filter((a) => a.company === job.company)
               .map((a) => (
-                <p
-                  key={a.title}
-                  className="mt-6 flex items-start gap-3 rounded-2xl border border-border bg-bg px-4 py-3 text-sm sm:items-center"
-                >
-                  {medal(a.place) && (
-                    <span aria-hidden="true" className="grid size-8 shrink-0 place-items-center rounded-full border border-border bg-card text-base">
-                      {medal(a.place)}
-                    </span>
-                  )}
-                  <span className="min-w-0">
-                    <span className="font-medium">{a.title}</span>
-                    <span className="text-muted"> · {formatMonth(a.date)}</span>
-                  </span>
-                </p>
+                <div key={a.title} className="mt-8 border-t border-border pt-6">
+                  <p className="text-sm text-muted">Award · {formatMonth(a.date)}</p>
+                  <p className="mt-1 text-lg font-semibold tracking-tight">{a.title}</p>
+                  <p className="mt-1 max-w-2xl text-pretty text-muted">{a.description}</p>
+                </div>
               ))}
           </article>
         ))}

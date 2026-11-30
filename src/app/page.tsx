@@ -36,10 +36,10 @@ export default async function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <Hero projectCount={projects.length} certCount={certs.length} />
       <Featured projects={getFeaturedProjects()} />
-      <Building />
       <Experience />
-      <Certifications certs={certs} />
+      <Building />
       <About />
+      <Certifications certs={certs} />
       <Contact />
     </>
   );

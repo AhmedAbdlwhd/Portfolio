@@ -7,14 +7,12 @@ import { site } from "@/lib/site";
 
 export function Hero({ projectCount, certCount }: { projectCount: number; certCount: number }) {
   const lines = toJsonLines({
-    name: site.name,
-    role: site.role,
-    focus: site.focus,
-    stack: site.stack,
+    award: "1st place, company-wide AI challenge",
+    internship: "5 AI/ML projects shipped",
     projects: projectCount,
     building: site.building.length,
     certifications: certCount,
-    email: site.email,
+    stack: site.stack,
   });
 
   return (
@@ -37,15 +35,12 @@ export function Hero({ projectCount, certCount }: { projectCount: number; certCo
           <Link href="/projects" className="btn btn-primary">
             View projects
           </Link>
-          <Link href="/#contact" className="btn btn-glass glass">
-            Get in touch
-          </Link>
           <CvButton />
         </Reveal>
       </div>
 
       <Reveal onLoad delay={0.3} className="min-w-0">
-        <TerminalCard command="cat profile.json" lines={lines} />
+        <TerminalCard command="cat highlights.json" lines={lines} />
       </Reveal>
     </section>
   );

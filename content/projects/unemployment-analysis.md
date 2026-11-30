@@ -7,6 +7,18 @@ date: 2026-02
 featured: true
 order: 3
 repo: https://github.com/AhmedAbdlwhd/unemployment-analysis
+context: Built during my ArpuPlus AI Engineer internship
+pipeline:
+  - label: Load
+    detail: "state-level CSV"
+  - label: Clean
+    detail: "drop 28 empty rows, parse dates"
+  - label: Aggregate
+    detail: "~50 readings → 1 per month"
+  - label: Visualise
+    detail: "trends + box plots"
+  - label: Conclude
+    detail: "plain-language insights"
 metric:
   value: "24.9%"
   label: peak national unemployment, May 2020

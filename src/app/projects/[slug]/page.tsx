@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CvButton } from "@/components/cv-button";
+import { Pipeline } from "@/components/pipeline";
 import { DemoVideo, Figure, LiveEmbed } from "@/components/project-media";
 import { ProjectVisual } from "@/components/project-visual";
 import { formatMonth } from "@/lib/format";
 import { renderMarkdown } from "@/lib/markdown";
 import { getProject, getProjects } from "@/lib/projects";
+import { site } from "@/lib/site";
 
 // Only projects that exist in /content/projects get a page; anything else is a 404.
 export const dynamicParams = false;
@@ -41,7 +44,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
   const prev = all[index - 1];
   const next = all[index + 1];
   const [cover, ...gallery] = project.images;
-  const { title, summary, tags, stack, date, repo, demoUrl, demoVideo, metric, visual } = project;
+  const { title, summary, tags, stack, date, repo, demoUrl, demoVideo, metric, visual, context, pipeline } = project;
 
   return (
     <article className="mx-auto w-full max-w-5xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16">
@@ -104,6 +107,16 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
         )}
       </dl>
 
+      {context && (
+        <p className="mt-4 flex items-center gap-2 text-sm text-muted">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="3" y="7" width="18" height="13" rx="2" />
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+          </svg>
+          {context}
+        </p>
+      )}
+
       {/* Cover: a screenshot if there is one, otherwise the card's visual */}
       <div className="mt-4">
         {cover ? (
@@ -118,6 +131,12 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
           )
         )}
       </div>
+
+      {pipeline && pipeline.length > 1 && (
+        <div className="mt-4">
+          <Pipeline steps={pipeline} />
+        </div>
+      )}
 
       {demoVideo && (
         <section id="demo" aria-labelledby="demo-title" className="mt-16 scroll-mt-28 space-y-5">
@@ -158,8 +177,24 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
         </section>
       )}
 
+      {/* Ask for the conversation while interest is highest */}
+      <section aria-labelledby="cta-title" className="card mt-24 flex flex-col items-start gap-5 p-8 sm:flex-row sm:items-center sm:justify-between sm:p-10">
+        <div>
+          <h2 id="cta-title" className="text-2xl font-semibold tracking-tight">
+            Want to talk about this project?
+          </h2>
+          <p className="mt-2 text-muted">I&apos;m happy to walk through the decisions and trade-offs behind it.</p>
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <a href={`mailto:${site.email}`} className="btn btn-primary">
+            Email me
+          </a>
+          <CvButton />
+        </div>
+      </section>
+
       {/* Previous / next */}
-      <nav aria-label="More projects" className="mt-24 grid gap-4 border-t border-border pt-10 sm:grid-cols-2">
+      <nav aria-label="More projects" className="mt-10 grid gap-4 border-t border-border pt-10 sm:grid-cols-2">
         {prev ? (
           <Link href={`/projects/${prev.slug}`} className="card card-hover p-6">
             <span className="font-mono text-xs text-muted">← Previous</span>

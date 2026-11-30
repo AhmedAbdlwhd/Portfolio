@@ -28,7 +28,7 @@ export function Certifications({ certs }: { certs: Certification[] }) {
   return (
     <Section
       id="certifications"
-      eyebrow="04 / Credentials"
+      eyebrow="05 / Credentials"
       title="Certifications"
       action={
         <a href={site.links.credly} target="_blank" rel="noopener noreferrer" className="btn btn-glass glass">
@@ -42,7 +42,7 @@ export function Certifications({ certs }: { certs: Certification[] }) {
           <div key={category}>
             <h3 className="mb-4 flex items-baseline gap-2 font-mono text-xs uppercase tracking-widest text-muted">
               {category}
-              <span className="text-muted/70">{certs.length}</span>
+              <span>{certs.length}</span>
             </h3>
             <CertGrid certs={certs} />
           </div>
